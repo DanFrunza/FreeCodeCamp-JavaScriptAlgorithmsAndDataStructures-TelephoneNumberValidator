@@ -1,1 +1,3 @@
 # FreeCodeCamp-JavaScriptAlgorithmsAndDataStructures-TelephoneNumberValidator
+
+![Picture](TelephoneNumberValidator.png)
